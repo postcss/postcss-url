@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "mime": "^3.0.0",
-    "minimatch": "^10.0.0",
+    "minimatch": "^11.0.10",
     "xxhashjs": "^0.2.2"
   },
   "devDependencies": {
